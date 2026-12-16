@@ -1,0 +1,5 @@
+../Core/Src/can_app.c:48:6:CANAPP_Init	1
+../Core/Src/can_app.c:74:13:CANAPP_Send	2
+../Core/Src/can_app.c:87:6:CANAPP_SendLedCommand	1
+../Core/Src/can_app.c:93:6:CANAPP_SendPrintCommand	1
+../Core/Src/can_app.c:100:6:CANAPP_RxFifo0Callback	9

@@ -1,0 +1,5 @@
+../Core/Src/can_app.c:48:6:CANAPP_Init	64	static
+../Core/Src/can_app.c:74:13:CANAPP_Send	24	static
+../Core/Src/can_app.c:87:6:CANAPP_SendLedCommand	16	static
+../Core/Src/can_app.c:93:6:CANAPP_SendPrintCommand	16	static
+../Core/Src/can_app.c:100:6:CANAPP_RxFifo0Callback	16	static
