@@ -3,7 +3,6 @@
   * @file           : can_app.c
   * @project        : STM32F042K6 CAN Master (STM32 <-> Arduino node)
   * @author         : Megavarshini
-  * @date           : 16-Dec-2026
   * @brief          : CAN application layer (master side) using STM32 HAL bxCAN.
   ******************************************************************************
   * @details
